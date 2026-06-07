@@ -1,0 +1,5 @@
+node_modules/
+.next/
+facedb.sqlite
+.env.local
+*.log
